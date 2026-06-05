@@ -1,0 +1,42 @@
+# Environment Variables
+
+.env
+.env.local
+.env.production
+
+# Credentials
+
+credentials.json
+service-account.json
+*.pem
+*.key
+
+# Logs
+
+*.log
+
+# Node Modules
+
+node_modules/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# VS Code
+
+.vscode/
+
+# N8N
+
+.n8n/
+
+# Temporary Files
+
+temp/
+tmp/
+
+# API Secrets
+
+secrets.json
