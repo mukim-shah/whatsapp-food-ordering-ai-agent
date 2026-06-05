@@ -1,6 +1,7 @@
 # 🍔 WhatsApp Food Ordering AI Agent
 
 **👨‍💻 Developed by Mukim Shah**
+
 **🚀 AI Agent & Workflow Automation Developer**
 
 ---
@@ -103,13 +104,6 @@ Orders are automatically stored with:
 7. Verify order storage
 
 ---
-
-## 📂 Project Structure
-
-(Structure here)
-
----
-
 ## 🚀 Business Use Cases
 
 - Restaurants
